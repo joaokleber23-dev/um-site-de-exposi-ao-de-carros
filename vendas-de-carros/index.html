@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=League+Gothic&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poiret+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>FP Sellection</title>
+</head>
+
+<body>
+    <header>
+        <img src="./img/logo.png" alt="logo FP Sellection">
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#carros" class="nav-link">Carros</a></li>
+                <li><a href="#contato" class="nav-link">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="container" id="home">
+        <div class="list">
+            <!-- Item 1 -->
+            <div class="item active">
+                <div class="car-img">
+                    <img src="./img/1.png" alt="imagem carro 1">
+                </div>
+                <div class="content">
+                    <p class="car-information">Único Dono</p>
+                    <h2>Porsche 911 Turbo</h2>
+                    <p class="description">
+                        O Porsche 911 Turbo S 2026 é um superesportivo icônico que redefine o desempenho diário, combinando luxo com tecnologia híbrida para entregar 711 cv.
+                    </p>
+                    <button class="information" data-car="porsche">saiba mais</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="item">
+                <div class="car-img">
+                    <img src="./img/2.png" alt="imagem carro 2">
+                </div>
+                <div class="content">
+                    <p class="car-information">Clássico</p>
+                    <h2>Ferrari</h2>
+                    <p class="description">
+                        A Ferrari, fundada por Enzo Ferrari em 1947 em Maranello, Itália, é uma das marcas de carros esportivos de luxo mais prestigiadas e icônicas do mundo.
+                    </p>
+                    <button class="information" data-car="ferrari">saiba mais</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="item">
+                <div class="car-img">
+                    <img src="./img/3.png" alt="imagem carro 3">
+                </div>
+                <div class="content">
+                    <p class="car-information">2015</p>
+                    <h2>Lamborghini</h2>
+                    <p class="description">
+                        A Lamborghini é uma renomada fabricante italiana de superesportivos, fundada em 1963, reconhecida pelo design agressivo, motores potentes e alta tecnologia.
+                    </p>
+                    <button class="information" data-car="lamborghini">saiba mais</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles -->
+        <div class="arrows">
+            <button id="prev"><img src="./img/arrow.png" alt="seta-esquerda"></button>
+            <button id="next"><img src="./img/arrow.png" alt="seta-direita"></button>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="indicators">
+            <div class="number">01</div>
+            <ul>
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </section>
+    
+    <!-- Modal de Informações -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title">Detalhes do Carro</h2>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="./scripts.js"></script>
+</body>
+
+</html>
